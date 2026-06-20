@@ -1,0 +1,44 @@
+{
+  "folders": [
+    {
+      "name": "ABG Stock Management System",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "editor.fontSize": 14,
+    "editor.tabSize": 2,
+    "editor.wordWrap": "on",
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+    "liveServer.settings.port": 5500,
+    "liveServer.settings.donotShowInfoMsg": true,
+    "editor.minimap.enabled": false,
+    "workbench.colorTheme": "Default Dark+",
+    "explorer.confirmDelete": false,
+    "html.format.wrapLineLength": 0
+  },
+  "extensions": {
+    "recommendations": [
+      "ritwickdey.liveserver",
+      "esbenp.prettier-vscode",
+      "formulahendry.auto-rename-tag",
+      "ecmel.vscode-html-css",
+      "naumovs.color-highlight",
+      "usernamehw.errorlens"
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Open in Browser",
+        "type": "chrome",
+        "request": "launch",
+        "file": "${workspaceFolder}/index.html"
+      }
+    ]
+  }
+}
